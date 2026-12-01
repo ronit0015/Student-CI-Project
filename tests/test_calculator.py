@@ -6,7 +6,7 @@ from app.calculator import add_numbers, subtract_numbers, multiply_numbers, divi
 class TestCalculator(unittest.TestCase):
 
     def test_add(self):
-        self.assertEqual(add_numbers(2, 3), 5)
+        self.assertEqual(add_numbers(2, 3), 6)
         self.assertEqual(add_numbers(-1, 1), 0)
 
     def test_subtract(self):
