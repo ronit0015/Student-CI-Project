@@ -39,6 +39,9 @@ Or run the same steps Jenkins runs:
 ```
 build.bat
 ```
+git add .
+git commit -m "Experiment 2: update README"
+git push
 
 ## How the CI works
 
