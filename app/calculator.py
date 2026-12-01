@@ -20,7 +20,7 @@ def divide_numbers(a, b):
 
 
 if __name__ == "__main__":
-    print("Application started")
+    print("Application started - CI Demo")
     print("2 + 3 =", add_numbers(2, 3))
     print("7 - 4 =", subtract_numbers(7, 4))
     print("6 * 5 =", multiply_numbers(6, 5))
